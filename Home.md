@@ -4,7 +4,7 @@ Welcome to the reactive-toolbox wiki!
 __Reactive Toolbox__ is a highly opinionated framework for writing modern, fast and efficient backend applications.
 
 ## Motivation
-Every project is started because of some kind of motivation behind it. __Reactive Toolbox__ is not an exception. The __Reactive Toolbox__ was started as a research for new ways to write Java (and not just Java) backend applications. Some of main reasons of dissatisfaction of current state of the things:
+Every project is started because of some kind of motivation behind it.\ __Reactive Toolbox__ is not an exception. The __Reactive Toolbox__ was started as a research for new ways to write Java (and not just Java) backend applications. Some of main reasons is heavy dissatisfaction of current state of the things:
  - Heavily outdated and error prone approaches.\
    Most Java backend application still written using synchronous code, using frameworks which use unnecessarily high amount of runtime reflection and promote "best practices" like code in string constants and exceptions in business logic.
  - Unacceptably high mental overhead doing projects using traditional approaches.\
